@@ -1,14 +1,14 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C38,100:0284C7&height=120&section=header&text=Systems%20%2F%20Networking%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20AI%20Research&fontSize=17&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn"
-    alt="Systems / Networking • Full-Stack Web • AI Research"
+    src="./assets/name-banner.svg"
+    alt='Hi, I am "Mohosinin Islam"'
     width="100%"
   />
 
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=2800&pause=1500&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Mohosinin+Islam!;Mohosinin+Islam"
-    alt="Mohosinin Islam"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=Systems+%26+Network+Engineer;Full-Stack+Web+Developer+(MERN);AI+%26+Computer+Vision+Researcher"
+    alt="Systems & Network Engineer • Full-Stack Web Developer • AI & Computer Vision Researcher"
   />
 
   <p>
@@ -126,15 +126,8 @@
 
 <br />
 
-<div align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1500&color=38BDF8&center=true&vCenter=true&width=560&lines=Thanks+for+visiting+my+profile!;Let's+connect+%26+build+something+great!"
-    alt="Thanks for visiting"
-  />
-</div>
-
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,45:111C38,100:0B1120&height=75&section=footer"
-  alt="Footer Wave"
+  src="./assets/footer-banner.svg"
+  alt="Thanks for visiting! Let's connect & build something great."
   width="100%"
 />

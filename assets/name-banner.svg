@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 150" width="100%" height="150">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#111C38" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="854" height="150" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      animation: slideRTL 10s linear infinite;
+    }
+
+    @keyframes slideRTL {
+      0% {
+        transform: translateX(870px);
+      }
+      100% {
+        transform: translateX(-560px);
+      }
+    }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <path
+      d="M0 0 L854 0 L854 108 Q640 148 427 118 T0 122 Z"
+      fill="url(#bgGrad)"
+      opacity="0.95"
+    />
+    <path
+      d="M0 0 L854 0 L854 122 Q620 92 427 128 T0 105 Z"
+      fill="url(#bgGrad)"
+      opacity="0.45"
+    />
+
+    <text x="0" y="76" class="title-text" fill="#F8FAFC">
+      Hi, I am <tspan fill="#38BDF8" font-weight="700">"Mohosinin Islam"</tspan>
+    </text>
+  </g>
+</svg>
