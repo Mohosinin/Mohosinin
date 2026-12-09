@@ -1,93 +1,93 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:112240,100:1F6FEB&height=180&section=header&text=Mohosinin%20Islam&fontSize=42&fontColor=F0F6FC&fontAlignY=36&desc=B.Sc.%20in%20CSE%20'26%20%E2%80%A2%20Dhaka%2C%20Bangladesh&descSize=15&descAlignY=57&animation=fadeIn"
-    alt="Mohosinin Islam Banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C38,100:0284C7&height=175&section=header&text=Mohosinin%20Islam&fontSize=42&fontColor=F8FAFC&fontAlignY=37&desc=Systems%20%26%20Network%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%20Researcher&descSize=14&descAlignY=58&animation=fadeIn"
+    alt="Mohosinin Islam"
     width="100%"
   />
 
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=540&lines=Systems+%26+Network+Engineer;Full-Stack+Developer+(MERN);Computer+Vision+Researcher"
-    alt="Roles"
-  />
+  <p>
+    <sub>Building resilient network systems, scalable MERN web apps, and computer vision models · Dhaka, Bangladesh</sub>
+  </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Open%20to%20Work-238636?style=for-the-badge" alt="Open to Work" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-0284C7?style=for-the-badge&labelColor=161B22" alt="Open to Work" />
     <a href="https://www.linkedin.com/in/mohosinin-islam-282970201/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
     </a>
     <a href="mailto:mohosinin.islam34@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=Mohosinin&style=for-the-badge&color=1F6FEB&label=Views" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Mohosinin&style=for-the-badge&color=0284C7&label=Views" alt="Profile Views" />
   </p>
 
 </div>
 
 <br />
 
-### 🧑‍💻 Profile
-
 ```ts
 const mohosinin = {
   education: "B.Sc. in CSE — Southeast University (2022–2026)",
   experience: "Systems Engineering Intern @ Race Online Limited",
-  targetRoles: ["Systems / Network Engineer", "Full-Stack Developer"],
-  research: "3 Peer-Reviewed Papers (IEEE Xplore, Springer LNNS, Elsevier)",
+  focus: ["Systems & Networking", "Full-Stack Web", "Computer Vision"],
   languages: ["Bangla", "English", "Hindi"],
 };
 ```
 
 <br />
 
-<h3 align="center">Engineering &amp; Research Map</h3>
+<h3 align="center">Core Expertise</h3>
 
-```mermaid
-flowchart LR
-    M(["Mohosinin Islam"]) --> S["Systems & Networking"]
-    M --> W["Full-Stack Web"]
-    M --> R["Computer Vision Research"]
-
-    S --> S1["Linux • VMware • SSH"]
-    S --> S2["VoIP (SIP/RTP) • IPPBX • NAT"]
-
-    W --> W1["React • Tailwind CSS • Firebase"]
-    W --> W2["Node.js • Express • MongoDB • Stripe"]
-
-    R --> R1["Self-Supervised & Transformers"]
-    R --> R2["IEEE Xplore • Springer LNNS • Elsevier"]
-```
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🌐 Systems &amp; Networking</h4>
+      <p>VoIP (SIP/RTP), IPPBX, NAT &amp; routing, Linux administration over SSH, and VMware virtualization.</p>
+      <sub><code>Linux</code> · <code>VMware</code> · <code>SSH</code> · <code>IPPBX</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>💻 Full-Stack Engineering</h4>
+      <p>End-to-end web apps with role-based dashboards, JWT auth, REST APIs, and Stripe payments.</p>
+      <sub><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>MongoDB</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧠 AI &amp; Research</h4>
+      <p>Self-supervised learning, vision transformers, Bangla handwriting recognition, and deep learning datasets.</p>
+      <sub><code>IEEE Xplore</code> · <code>Springer</code> · <code>Elsevier</code></sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
-<h3 align="center">Featured Work</h3>
+<h3 align="center">Selected Work</h3>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🚀 Selected Projects</h4>
+      <h4>🚀 Projects</h4>
       <p>
-        <b>🩸 BloodBond</b> — Blood donation platform with blood-group &amp; location search, role-based dashboards, JWT auth, and Stripe integration.<br />
-        <sub><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Stripe</code></sub>
+        <b>🩸 BloodBond</b> — Blood donation platform with group/location search, role-based dashboards &amp; Stripe integration.<br />
+        <sub><code>React</code> · <code>Tailwind</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>Stripe</code></sub>
       </p>
       <p>
-        <b>🐾 PawMart</b> — Pet adoption &amp; product marketplace with category filters, search, auth flow, and listing management.<br />
-        <sub><code>React</code> <code>Tailwind</code> <code>Node.js</code> <code>Express</code> <code>Firebase</code></sub>
+        <b>🐾 PawMart</b> — Pet adoption &amp; marketplace with category filters, search, auth flow &amp; listing management.<br />
+        <sub><code>React</code> · <code>Tailwind</code> · <code>Express</code> · <code>Firebase</code> · <code>JWT</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>📚 Research &amp; Publications</h4>
+      <h4>📚 Publications</h4>
       <p>
         <b>Hybrid Self-Supervised &amp; Transformer Image Representation</b><br />
-        <sub>2nd Author • SPICSCON 2026 • <i>IEEE Xplore (Accepted)</i></sub>
+        <img src="https://img.shields.io/badge/IEEE%20Xplore-Accepted-0284C7?style=flat-square&labelColor=161B22" alt="IEEE Xplore" /> <sub>2nd Author · SPICSCON 2026</sub>
       </p>
       <p>
-        <b>Transformer-Driven Recognition of Unfiltered Bangla Handwriting</b><br />
-        <sub>2nd Author • MIET 2026 • <i>Springer LNNS (Accepted)</i></sub>
+        <b>Transformer Recognition of Unfiltered Bangla Handwriting</b><br />
+        <img src="https://img.shields.io/badge/Springer%20LNNS-Accepted-0284C7?style=flat-square&labelColor=161B22" alt="Springer LNNS" /> <sub>2nd Author · MIET 2026</sub>
       </p>
       <p>
         <b>BDryFish: Dried Fish Species Deep Learning Dataset</b><br />
-        <sub>4th Author • <i>Data in Brief, Elsevier (Published, SCI)</i></sub>
+        <img src="https://img.shields.io/badge/Elsevier%20SCI-Published-238636?style=flat-square&labelColor=161B22" alt="Elsevier SCI" /> <sub>4th Author · Data in Brief 2025</sub>
       </p>
     </td>
   </tr>
@@ -99,8 +99,6 @@ flowchart LR
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,py,cpp,react,nodejs,express,mongodb,tailwind,firebase,linux,git,vscode&perline=6&theme=dark" alt="Tech Stack" />
-  <br />
-  <sub>Languages, Web Frameworks, Systems &amp; Developer Tooling</sub>
 </div>
 
 <br />
@@ -111,16 +109,16 @@ flowchart LR
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mohosinin&theme=tokyonight"
     alt="Top Languages"
-    height="175"
+    height="172"
   />
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Mohosinin&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Mohosinin&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"
     alt="GitHub Streak"
-    height="175"
+    height="172"
   />
   <br />
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mohosinin&theme=tokyo-night&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mohosinin&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=38BDF8&hide_border=true"
     alt="Contribution Activity Graph"
     width="745"
   />
@@ -129,7 +127,7 @@ flowchart LR
 <br />
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,55:112240,100:0D1117&height=85&section=footer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,45:111C38,100:0B1120&height=75&section=footer"
   alt="Footer Wave"
   width="100%"
 />
