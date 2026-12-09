@@ -13,10 +13,10 @@
   <style>
     .title-text {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 36px;
+      font-size: 48px;
       font-weight: 600;
       letter-spacing: 0.4px;
-      animation: slideRTL 10s linear infinite;
+      animation: slideRTL 7.5s linear infinite;
     }
 
     @keyframes slideRTL {
@@ -24,7 +24,7 @@
         transform: translateX(870px);
       }
       100% {
-        transform: translateX(-560px);
+        transform: translateX(-720px);
       }
     }
   </style>
@@ -41,7 +41,7 @@
       opacity="0.45"
     />
 
-    <text x="0" y="76" class="title-text" fill="#F8FAFC">
+    <text x="0" y="82" class="title-text" fill="#F8FAFC">
       Hi, I am <tspan fill="#38BDF8" font-weight="700">"Mohosinin Islam"</tspan>
     </text>
   </g>
