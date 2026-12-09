@@ -7,11 +7,12 @@
   />
 
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Systems+%26+Network+Engineer;Full-Stack+Developer+(MERN);Computer+Vision+Researcher"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=540&lines=Systems+%26+Network+Engineer;Full-Stack+Developer+(MERN);Computer+Vision+Researcher"
     alt="Roles"
   />
 
   <p>
+    <img src="https://img.shields.io/badge/Open%20to%20Work-238636?style=for-the-badge" alt="Open to Work" />
     <a href="https://www.linkedin.com/in/mohosinin-islam-282970201/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
     </a>
@@ -25,29 +26,68 @@
 
 <br />
 
-<h3 align="center">Core Focus</h3>
+### 🧑‍💻 Profile
+
+```ts
+const mohosinin = {
+  education: "B.Sc. in CSE — Southeast University (2022–2026)",
+  experience: "Systems Engineering Intern @ Race Online Limited",
+  targetRoles: ["Systems / Network Engineer", "Full-Stack Developer"],
+  research: "3 Peer-Reviewed Papers (IEEE Xplore, Springer LNNS, Elsevier)",
+  languages: ["Bangla", "English", "Hindi"],
+};
+```
+
+<br />
+
+<h3 align="center">Engineering &amp; Research Map</h3>
+
+```mermaid
+flowchart LR
+    M(["Mohosinin Islam"]) --> S["Systems & Networking"]
+    M --> W["Full-Stack Web"]
+    M --> R["Computer Vision Research"]
+
+    S --> S1["Linux • VMware • SSH"]
+    S --> S2["VoIP (SIP/RTP) • IPPBX • NAT"]
+
+    W --> W1["React • Tailwind CSS • Firebase"]
+    W --> W2["Node.js • Express • MongoDB • Stripe"]
+
+    R --> R1["Self-Supervised & Transformers"]
+    R --> R2["IEEE Xplore • Springer LNNS • Elsevier"]
+```
+
+<br />
+
+<h3 align="center">Featured Work</h3>
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
-      <h4>🌐 Systems &amp; Networking</h4>
+    <td width="50%" valign="top">
+      <h4>🚀 Selected Projects</h4>
       <p>
-        Linux, VMware, SSH, VoIP (SIP/RTP), IPPBX, NAT &amp; Routing.<br />
-        <sub><i>ex-Intern @ Race Online Ltd.</i></sub>
+        <b>🩸 BloodBond</b> — Blood donation platform with blood-group &amp; location search, role-based dashboards, JWT auth, and Stripe integration.<br />
+        <sub><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Stripe</code></sub>
+      </p>
+      <p>
+        <b>🐾 PawMart</b> — Pet adoption &amp; product marketplace with category filters, search, auth flow, and listing management.<br />
+        <sub><code>React</code> <code>Tailwind</code> <code>Node.js</code> <code>Express</code> <code>Firebase</code></sub>
       </p>
     </td>
-    <td width="33%" valign="top">
-      <h4>💻 Full-Stack Web</h4>
+    <td width="50%" valign="top">
+      <h4>📚 Research &amp; Publications</h4>
       <p>
-        React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Firebase, REST APIs.<br />
-        <sub><i>Scalable MERN Applications</i></sub>
+        <b>Hybrid Self-Supervised &amp; Transformer Image Representation</b><br />
+        <sub>2nd Author • SPICSCON 2026 • <i>IEEE Xplore (Accepted)</i></sub>
       </p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🧠 AI &amp; Research</h4>
       <p>
-        Co-authored 3 peer-reviewed Computer Vision papers.<br />
-        <sub><i>IEEE Xplore • Springer LNNS • Elsevier</i></sub>
+        <b>Transformer-Driven Recognition of Unfiltered Bangla Handwriting</b><br />
+        <sub>2nd Author • MIET 2026 • <i>Springer LNNS (Accepted)</i></sub>
+      </p>
+      <p>
+        <b>BDryFish: Dried Fish Species Deep Learning Dataset</b><br />
+        <sub>4th Author • <i>Data in Brief, Elsevier (Published, SCI)</i></sub>
       </p>
     </td>
   </tr>
@@ -60,7 +100,7 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,py,cpp,react,nodejs,express,mongodb,tailwind,firebase,linux,git,vscode&perline=6&theme=dark" alt="Tech Stack" />
   <br />
-  <sub>Languages, Frameworks &amp; Infrastructure</sub>
+  <sub>Languages, Web Frameworks, Systems &amp; Developer Tooling</sub>
 </div>
 
 <br />
