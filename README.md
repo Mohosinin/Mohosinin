@@ -1,7 +1,7 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C38,100:0284C7&height=175&section=header&text=Mohosinin%20Islam&fontSize=42&fontColor=F8FAFC&fontAlignY=37&desc=Systems%20%26%20Network%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%20Researcher&descSize=14&descAlignY=58&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C38,100:0284C7&height=175&section=header&text=Mohosinin%20Islam&fontSize=42&fontColor=F8FAFC&fontAlignY=37&desc=Systems%20%2F%20Networking%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20AI%20Research&descSize=14&descAlignY=58&animation=fadeIn"
     alt="Mohosinin Islam"
     width="100%"
   />
@@ -79,15 +79,15 @@ const mohosinin = {
       <h4>📚 Publications</h4>
       <p>
         <b>Hybrid Self-Supervised &amp; Transformer Image Representation</b><br />
-        <img src="https://img.shields.io/badge/IEEE%20Xplore-Accepted-0284C7?style=flat-square&labelColor=161B22" alt="IEEE Xplore" /> <sub>2nd Author · SPICSCON 2026</sub>
+        <code>IEEE Xplore · Accepted</code> <sub>2nd Author · SPICSCON 2026</sub>
       </p>
       <p>
         <b>Transformer Recognition of Unfiltered Bangla Handwriting</b><br />
-        <img src="https://img.shields.io/badge/Springer%20LNNS-Accepted-0284C7?style=flat-square&labelColor=161B22" alt="Springer LNNS" /> <sub>2nd Author · MIET 2026</sub>
+        <code>Springer LNNS · Accepted</code> <sub>2nd Author · MIET 2026</sub>
       </p>
       <p>
         <b>BDryFish: Dried Fish Species Deep Learning Dataset</b><br />
-        <img src="https://img.shields.io/badge/Elsevier%20SCI-Published-238636?style=flat-square&labelColor=161B22" alt="Elsevier SCI" /> <sub>4th Author · Data in Brief 2025</sub>
+        <code>Elsevier SCI · Published</code> <sub>4th Author · Data in Brief 2025</sub>
       </p>
     </td>
   </tr>
