@@ -1,9 +1,14 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C38,100:0284C7&height=175&section=header&text=Mohosinin%20Islam&fontSize=42&fontColor=F8FAFC&fontAlignY=37&desc=Systems%20%2F%20Networking%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20AI%20Research&descSize=14&descAlignY=58&animation=fadeIn"
-    alt="Mohosinin Islam"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C38,100:0284C7&height=120&section=header&text=Systems%20%2F%20Networking%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20AI%20Research&fontSize=17&fontColor=F8FAFC&fontAlignY=40&animation=fadeIn"
+    alt="Systems / Networking • Full-Stack Web • AI Research"
     width="100%"
+  />
+
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=2800&pause=1500&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Mohosinin+Islam!;Mohosinin+Islam"
+    alt="Mohosinin Islam"
   />
 
   <p>
@@ -120,6 +125,13 @@
 </div>
 
 <br />
+
+<div align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1500&color=38BDF8&center=true&vCenter=true&width=560&lines=Thanks+for+visiting+my+profile!;Let's+connect+%26+build+something+great!"
+    alt="Thanks for visiting"
+  />
+</div>
 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,45:111C38,100:0B1120&height=75&section=footer"
