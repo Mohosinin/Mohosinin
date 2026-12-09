@@ -1,13 +1,15 @@
 <div align="center">
 
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohosinin+Islam;Systems+%26+Network+Engineer;Full-Stack+Developer+(MERN);Computer+Vision+Researcher"
-    alt="Mohosinin Islam"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Mohosinin%20Islam&fontSize=44&fontColor=F0F6FC&fontAlignY=38&desc=B.Sc.%20in%20CSE%20'26%20%E2%80%A2%20Dhaka%2C%20Bangladesh&descSize=16&descAlignY=58&animation=fadeIn"
+    alt="Mohosinin Islam Banner"
+    width="100%"
   />
 
-  <p>
-    <sub>B.Sc. in CSE (Southeast University '26) &nbsp;•&nbsp; Systems &amp; Networking &nbsp;•&nbsp; Full-Stack &amp; AI Research</sub>
-  </p>
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=580&lines=Systems+%26+Network+Engineer;Full-Stack+Developer+(MERN);Computer+Vision+Researcher"
+    alt="Roles"
+  />
 
   <p>
     <a href="https://www.linkedin.com/in/mohosinin-islam-282970201/" target="_blank">
@@ -20,15 +22,15 @@
 
 </div>
 
----
+<br />
 
-### About
+### Core Focus
 
-- **Systems & Networking** — Linux, VMware, SSH, VoIP (SIP/RTP), IPPBX, NAT & Routing *(ex-Intern @ Race Online Limited)*
-- **Full-Stack Web** — React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Firebase
-- **Research** — Co-authored 3 peer-reviewed papers in Computer Vision *(IEEE Xplore, Springer LNNS, Elsevier Data in Brief)*
+| 🌐 Systems & Networking | 💻 Full-Stack Development | 🧠 AI & Research |
+| :--- | :--- | :--- |
+| Linux, VMware, SSH, VoIP (SIP/RTP), IPPBX, NAT & Routing *(ex-Intern @ Race Online Ltd.)* | React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Firebase, REST APIs | Co-authored 3 peer-reviewed Computer Vision papers *(IEEE Xplore, Springer LNNS, Elsevier)* |
 
----
+<br />
 
 ### Tech Stack
 
@@ -36,7 +38,7 @@
   <img src="https://skillicons.dev/icons?i=js,py,cpp,react,nodejs,express,mongodb,tailwind,firebase,linux,git,vscode&perline=6&theme=dark" alt="Tech Stack" />
 </div>
 
----
+<br />
 
 ### GitHub Activity
 
@@ -58,3 +60,11 @@
     height="175"
   />
 </div>
+
+<br />
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=90&section=footer"
+  alt="Footer Wave"
+  width="100%"
+/>
