@@ -25,14 +25,9 @@
 
 <br />
 
-```ts
-const mohosinin = {
-  education: "B.Sc. in CSE — Southeast University (2022–2026)",
-  experience: "Systems Engineering Intern @ Race Online Limited",
-  focus: ["Systems & Networking", "Full-Stack Web", "Computer Vision"],
-  languages: ["Bangla", "English", "Hindi"],
-};
-```
+<div align="center">
+  <code>🎓 B.Sc. in CSE — Southeast University (2022–2026)</code> &nbsp;·&nbsp; <code>💼 ex-Systems Engineering Intern @ Race Online Limited</code>
+</div>
 
 <br />
 
